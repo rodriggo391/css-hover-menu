@@ -1,0 +1,54 @@
+<ul>
+    <li>Home</li>
+    <li>Sobre</li>
+    <li>Contato
+      <ul>
+        <li>Email</li>
+        <li>Telefone</li>
+        <li>WhatsApp</li>
+      </ul>
+    </li>
+  </ul>
+
+ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      position: relative;
+      display: inline-block;
+      padding: 10px 20px;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Submenu escondido */
+    li ul {
+      display: none;
+      position: absolute;
+      top: 100%; /* aparece abaixo do item */
+      left: 0;
+      background: #f9f9f9;
+      border: 1px solid #ccc;
+      min-width: 150px;
+    }
+
+    li ul li {
+      display: block;
+      padding: 10px;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    li ul li:hover {
+      background: #299a3d;
+      color: whitesmoke;
+    }
+
+    /* Mostrar submenu ao passar o mouse */
+    li:hover ul {
+      display: block;
+    }
